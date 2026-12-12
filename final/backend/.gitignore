@@ -1,0 +1,13 @@
+/instance/
+.env
+
+# Environment variables
+.env
+.env.*
+
+# Google service account credentials
+credentials/
+sheet-service-account.json
+
+# Allow environment template
+!.env.example

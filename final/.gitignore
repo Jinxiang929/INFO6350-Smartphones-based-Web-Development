@@ -1,0 +1,14 @@
+
+# Gradle caches and backups
+.gradle/
+.gradle.backup-*/
+
+# Build outputs
+build/
+.kotlin/
+
+# Local configuration
+local.properties
+
+# macOS
+.DS_Store
